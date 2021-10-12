@@ -1,8 +1,8 @@
 %global pypi_name cmd2
 
 Name:             python-%{pypi_name}
-Version:          1.4.0
-Release:          2%{?dist}
+Version:          2.2.0
+Release:          1%{?dist}
 Summary:          Extra features for standard library's cmd module
 
 License:          MIT
@@ -43,10 +43,6 @@ BuildRequires:    python3-setuptools
 BuildRequires:    python3-setuptools_scm
 BuildRequires:    dos2unix
 
-Requires:         python3-pyparsing
-Requires:         python3-pyperclip
-Requires:         python3-six
-Requires:         python3-wcwidth
 Requires:         /usr/bin/which
 %{?python_provide:%python_provide python3-cmd2}
 
@@ -63,11 +59,33 @@ Requires:         /usr/bin/which
 
 %files -n python3-%{pypi_name}
 %license LICENSE
-%doc CHANGELOG.md CONTRIBUTING.md README.md CODE_OF_CONDUCT.md docs
+%doc CHANGELOG.md README.md docs
 %{python3_sitelib}/cmd2
 %{python3_sitelib}/%{pypi_name}-%{version}*
 
 %changelog
+* Sat Sep 25 2021 Kevin Fenzi <kevin@scrye.com> - 2.2.0-1
+- Update to 2.2.0. Fixes rhbz#2004224
+
+* Sun Aug 08 2021 Kevin Fenzi <kevin@scrye.com> - 2.1.2-1
+- Update to 2.1.2. Fixes rhbz#1971701
+
+* Fri Jul 23 2021 Fedora Release Engineering <releng@fedoraproject.org> - 2.1.1-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
+
+* Sat Jun 19 2021 Kevin Fenzi <kevin@scrye.com> - 2.1.1-1
+- Update to 2.1.1. Fixed rhbz#1971701
+
+* Mon Jun 07 2021 Python Maint <python-maint@redhat.com> - 2.0.1-2
+- Rebuilt for Python 3.10
+
+* Mon Jun 07 2021 Ken Dreyer <kdreyer@redhat.com> - 2.0.1-1
+- Update to latest upstream release
+- Remove explicit Requires
+
+* Fri Jun 04 2021 Python Maint <python-maint@redhat.com> - 1.4.0-3
+- Rebuilt for Python 3.10
+
 * Wed Jan 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 1.4.0-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
 
