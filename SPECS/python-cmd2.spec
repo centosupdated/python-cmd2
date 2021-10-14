@@ -1,7 +1,7 @@
 %global pypi_name cmd2
 
 Name:             python-%{pypi_name}
-Version:          2.2.0
+Version:          2.1.2
 Release:          1%{?dist}
 Summary:          Extra features for standard library's cmd module
 
@@ -64,9 +64,6 @@ Requires:         /usr/bin/which
 %{python3_sitelib}/%{pypi_name}-%{version}*
 
 %changelog
-* Sat Sep 25 2021 Kevin Fenzi <kevin@scrye.com> - 2.2.0-1
-- Update to 2.2.0. Fixes rhbz#2004224
-
 * Sun Aug 08 2021 Kevin Fenzi <kevin@scrye.com> - 2.1.2-1
 - Update to 2.1.2. Fixes rhbz#1971701
 
